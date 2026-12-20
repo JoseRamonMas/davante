@@ -19,17 +19,9 @@ Para cerrar esta unidad con estándares actuales, debemos actualizar cuatro conc
 
 | Concepto en los apuntes | Estándar actual en la industria | ¿Por qué ha cambiado? |
 | --- | --- | --- |
-| **Exportar JAR + JRE externo**
-
- | **Runtime autocontenido (`jlink` + `jpackage`)** | Desde **Java 14**, el propio JDK incluye `jpackage`. Esta herramienta empaqueta tu código junto con una **versión recortada y privada de Java**. El usuario instala tu app y funciona aunque no tenga Java en su ordenador. |
-| **Launch4j + Inno Setup**
-
- | **Instaladores nativos directos (`.msi`, `.exe`, `.dmg`)** | `jpackage` genera directamente un instalador nativo del sistema operativo (con icono, licencia, rutas de instalación y desinstalador en el Panel de Control) sin necesitar software intermedio. |
-| **Gestores clásicos (`apt:` web, `checkinstall`)**
-
- | **Gestores modernos y formatos aislados** | En **Windows**, hoy se usa **MSIX** y gestores por consola como **Winget** (`winget install`). En **Linux** (ámbito teórico), además de `.deb` y `.rpm`, triunfan los paquetes universales autocontenidos como **AppImage**, **Flatpak** y **Snap**, así como **Docker** para entornos servidor.
-
- |
+| **Exportar JAR + JRE externo** | **Runtime autocontenido (`jlink` + `jpackage`)** | Desde **Java 14**, el propio JDK incluye `jpackage`. Esta herramienta empaqueta tu código junto con una **versión recortada y privada de Java**. El usuario instala tu app y funciona aunque no tenga Java en su ordenador. |
+| **Launch4j + Inno Setup** | **Instaladores nativos directos (`.msi`, `.exe`, `.dmg`)** | `jpackage` genera directamente un instalador nativo del sistema operativo (con icono, licencia, rutas de instalación y desinstalador en el Panel de Control) sin necesitar software intermedio. |
+| **Gestores clásicos (`apt:` web, `checkinstall`)** | **Gestores modernos y formatos aislados** | En **Windows**, hoy se usa **MSIX** y gestores por consola como **Winget** (`winget install`). En **Linux** (ámbito teórico), además de `.deb` y `.rpm`, triunfan los paquetes universales autocontenidos como **AppImage**, **Flatpak** y **Snap**, así como **Docker** para entornos servidor. |
 | **Compilación manual en el PC del programador** | **CI/CD (Integración y Despliegue Continuo)** | En entornos profesionales (ámbito teórico), los instaladores no se generan en el equipo local del desarrollador, sino automáticamente en la nube (mediante **GitHub Actions** o **GitLab CI**) cada vez que se publica una nueva versión (`Release`), firmando el código mediante certificados almacenados como secretos. |
 
 ---
